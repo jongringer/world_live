@@ -298,9 +298,9 @@ const CHANNELS = [
     note:'MBCNEWS 채널의 그때그때 라이브를 따라갑니다(채널 ID 방식). 고정 스트림이 끊겼을 때 대체 소스로 쓰세요.' },
 
   { id:'sbsnews', name:'SBS 뉴스', short:'SBS', country:'한국', cc:'KR', zone:'KOREA',
-    kind:'youtube-video', src:'UDYYiaH3C5Q', status:'live', ytChannel:'UCkinYTS9IHqOEwR1Sze2JTw',
+    kind:'youtube-video', src:'MKeTxAZkXTg', status:'live', ytChannel:'UCkinYTS9IHqOEwR1Sze2JTw',
     web:'https://www.sbs.co.kr/live/S01',
-    note:'SBS 뉴스가 내보내는 \'SBS 실시간 라이브\'를 고정 영상으로 연결합니다(2026-11-29 15시 교체 — 이전 ID -OvvxaIeU4Y는 종료, 현 라이브는 \'[🔴LIVE] “100% 위헌, 이재명 탈옥법” 국민의힘, 경북 상주·문경 규탄대회 / SBS 실시간 라이브\'). SBS는 실시간 라이브를 수시로 새 영상으로 갈아 끼우므로, 끊기면 소스 라이브러리에서\nSBS 실시간 라이브의 새 주소로 바꿔 주세요. SBS play 온에어 페이지는 60초 미리보기 뒤 로그인을 요구해 쓸 수 없습니다.' },
+    note:'SBS 뉴스가 내보내는 \'SBS 실시간 라이브\'를 고정 영상으로 연결합니다(2026-11-30 15시 교체 — 이전 ID UDYYiaH3C5Q는 종료(전날 국민의힘 규탄대회 중계), 현 라이브는 \'[🔴속보] ‘불의 고리’ 캄차카 규모 7.4 지진.. 짐작 불가능한 ‘대재앙’ 오나 / SBS 실시간 라이브\'). SBS는 실시간 라이브를 수시로 새 영상으로 갈아 끼우므로, 끊기면 소스 라이브러리에서\nSBS 실시간 라이브의 새 주소로 바꿔 주세요. SBS play 온에어 페이지는 60초 미리보기 뒤 로그인을 요구해 쓸 수 없습니다.' },
 
   { id:'sbsnews_auto', name:'SBS 뉴스 · 자동', short:'SBS', country:'한국', cc:'KR', zone:'KOREA',
     kind:'youtube', src:'UCkinYTS9IHqOEwR1Sze2JTw', status:'live', alt:true,
@@ -328,19 +328,19 @@ const CHANNELS = [
     note:'MBN News 공식 유튜브 채널의 그때그때 라이브(채널 ID 방식). 온에어 HLS가 막힐 때 대체 소스로 쓰세요.' },
 
   { id:'jtbcnews', name:'JTBC 뉴스', short:'JTBC', country:'한국', cc:'KR', zone:'KOREA',
-    kind:'youtube-video', src:'9iJxXgKopuY', status:'live', ytChannel:'UCsU-I-vHLiaMfV_ceaYz5rQ',
+    kind:'youtube-video', src:'Kty7aiIUuIE', status:'live', ytChannel:'UCsU-I-vHLiaMfV_ceaYz5rQ',
     web:'https://onair.jtbc.co.kr/',
-    note:'JTBC 뉴스가 내보내는 실시간 라이브를 고정 영상으로 연결합니다(2026-11-30 06시 교체 — 이전 ID wPx85jC3hSE는 종료, 현 라이브는 \'[LIVE] 내일 “조희대 탄핵” 분수령 될 전국법관회의…여야 앞다퉈 “호소전” / JTBC News\'). JTBC 온에어 API는 외부 출처(CORS)를 거부해 페이지 안 재생이 불가합니다. 방송사가 새 라이브로 갈아 끼우면 소스 라이브러리에서 새 주소로 바꿔 주세요.' },
+    note:'JTBC 뉴스가 내보내는 실시간 라이브를 고정 영상으로 연결합니다(2026-11-30 15시 교체 — 이전 ID 9iJxXgKopuY는 종료, 현 라이브는 \'[LIVE] [속보] 전국법관대표회의 오후 속개…\'조희대 탄핵\' 안건 논의 전망 /JTBC News\'). JTBC 온에어 API는 외부 출처(CORS)를 거부해 페이지 안 재생이 불가합니다. 방송사가 새 라이브로 갈아 끼우면 소스 라이브러리에서 새 주소로 바꿔 주세요.' },
 
   { id:'tvchosun_news', name:'TV조선 뉴스', short:'TV조선', country:'한국', cc:'KR', zone:'KOREA',
-    kind:'youtube-video', src:'a6-06IGxYCU', status:'live', ytChannel:'UCWlV3Lz_55UaX4JsMj-z__Q',
+    kind:'youtube-video', src:'tVrxZFJ_n-Q', status:'live', ytChannel:'UCWlV3Lz_55UaX4JsMj-z__Q',
     web:'https://broadcast.tvchosun.com/onair/on.cstv',
-    note:'뉴스TVCHOSUN이 내보내는 무조건 간다 LIVE를 고정 영상으로 연결합니다(2026-11-29 15시 교체 — 이전 ID huqtPMvihjE는 종료, 현 라이브는 \'[🔴 속보] 한동훈 “제명 결의 무효 확인 소 제기와 효력 정지 가처분 신청할 것” [이슈PLAY]\'). TV조선 온에어 스트림은 http 전용·인증서 불일치로 https 화면에서 재생되지 않습니다. 방송사가 새 라이브로 갈아 끼우면 새 주소로 바꿔 주세요.' },
+    note:'뉴스TVCHOSUN이 내보내는 무조건 간다 LIVE를 고정 영상으로 연결합니다(2026-11-30 15시 교체 — 이전 ID a6-06IGxYCU는 종료, 현 라이브는 \'이재명, 등산화 밑창이 하필 기자단과 첫 산행서 떨어져?... [✒️뉴스트라다무스 Replay]\' — 채널 /live가 고르는 편성 라이브). TV조선 온에어 스트림은 http 전용·인증서 불일치로 https 화면에서 재생되지 않습니다. 방송사가 새 라이브로 갈아 끼우면 새 주소로 바꿔 주세요.' },
 
   { id:'channela_news', name:'채널A 뉴스', short:'채널A', country:'한국', cc:'KR', zone:'KOREA',
-    kind:'youtube-video', src:'BhgENAlaVZU', status:'live', ytChannel:'UCfq4V1DAuaojnr2ryvWNysw',
+    kind:'youtube-video', src:'bNZEVVLE9xw', status:'live', ytChannel:'UCfq4V1DAuaojnr2ryvWNysw',
     web:'https://www.ichannela.com/com/cmm/onair.do',
-    note:'채널A 뉴스가 내보내는 라이브를 켜라 실시간 라이브를 고정 영상으로 연결합니다(2026-11-30 06시 교체 — 이전 ID r3Cd6Vy268w는 종료, 현 라이브는 \'[LIVE] [다시보기] 단둥 철교 가림막…이번 주 김정은 방중설 / 채널A\' — 채널A가 주말·새벽에 24시간 재방송 라이브로 돌리는 편성). 채널A는 같은 시각 다른 라이브를 따로 송출하는 경우가 있어 채널 /live가 고르는 쪽을 ID로 잡습니다. 방송사가 새 라이브로 갈아 끼우면 새 주소로 바꿔 주세요.' },
+    note:'채널A 뉴스가 내보내는 라이브를 켜라 실시간 라이브를 고정 영상으로 연결합니다(2026-11-30 15시 교체 — 이전 ID BhgENAlaVZU는 종료, 현 라이브는 \'[🔴이슈를 켜라] [LIVE] 안철수 “한동훈, 억울하면 명의 도용자 먼저 밝혀내야” / 채널A\'). 채널A는 같은 시각 다른 라이브를 따로 송출하는 경우가 있어 채널 /live가 고르는 쪽을 ID로 잡습니다. 방송사가 새 라이브로 갈아 끼우면 새 주소로 바꿔 주세요.' },
 
   /* ── 경제뉴스 9분할 전용 — 한국 경제 채널 (2026-11-25 실측)
      사용자 지시(2026-11-25 03:33): "한국은 한국경제 매일경제 삼프로 같은 유튜브 매체부터 라이브하는
@@ -361,9 +361,9 @@ const CHANNELS = [
     note:'매일경제TV 24시간 라이브(공식 유튜브 @mkeconomy_tv)를 고정 영상으로 연결합니다 — 2026-11-25 06:10 교체(이전 ID _as5avhckoM은 다시보기로 끝남).' },
 
   { id:'sampro', name:'삼프로TV', short:'삼프로', country:'한국', cc:'KR', zone:'KOREA',
-    kind:'youtube-video', src:'NZouUrCcCng', ytChannel:'UChlv4GSd7OQl3js-jkLOnFA', status:'live',
+    kind:'youtube-video', src:'GdCI3_l8QpQ', ytChannel:'UChlv4GSd7OQl3js-jkLOnFA', status:'live',
     web:'https://www.youtube.com/@3protv/live',
-    note:'삼프로TV(경제의 신과 함께) 라이브를 고정 영상으로 연결합니다 — 2026-11-30 06시 교체(이전 ID XKLl70T41Bc는 27일 오후 방송 전체보기 다시보기로 끝남, 현 라이브는 \'AI·반도체 반등 속 뉴욕증시 일제히 상승…_26.11.30 [월스트리트 모닝브리핑]\'). 장 마감 뒤에도 편성 라이브가 이어지고, 방송사가 새 라이브로 갈아 끼우면 채널 라이브로 자동 전환됩니다.' },
+    note:'삼프로TV(경제의 신과 함께) 라이브를 고정 영상으로 연결합니다 — 2026-11-30 15시 교체(이전 ID NZouUrCcCng는 오전 월스트리트 모닝브리핑 종료, 현 라이브는 \'⏱️증안펀드 기대감에 되찾은 5,100선…삼전닉스 \'활활\', 코스피 수급 공백 해소될까?ㅣ[2시 마켓워치]\'). 장 마감 뒤에도 편성 라이브가 이어지고, 방송사가 새 라이브로 갈아 끼우면 채널 라이브로 자동 전환됩니다.' },
 
   { id:'osun', name:'오선의 미증시', short:'오선', country:'한국', cc:'KR', zone:'KOREA',
     kind:'youtube', src:'UC_JJ_NhRqPKcIOj5Ko3W_3w', status:'live',
@@ -445,8 +445,8 @@ const CHANNEL_BY_ID = CHANNELS.reduce((m, c) => (m[c.id] = c, m), {});
 /* 이 카탈로그의 빌드 표식 — 화면 하단 신호 스트립에 표시됩니다.
    휴대폰이 옛 파일(브라우저 캐시)을 불러왔는지 이 한 줄로 확인할 수 있고,
    채널·소스를 고칠 때마다 이 값과 index.html의 ?v= 를 함께 올려 주세요. */
-const CHANNELS_BUILD = 'SRC 11-30a';
-const CHANNELS_BUILD_DETAIL = '2026-11-30 06시 라이브 점검(끊긴 고정 영상 3개 교체 — JTBC·채널A·삼프로TV / Fox Business·Euronews Business·TV조선은 진행 중 라이브 없어 유지)';
+const CHANNELS_BUILD = 'SRC 11-30b';
+const CHANNELS_BUILD_DETAIL = '2026-11-30 15시 라이브 점검(끊긴 고정 영상 5개 교체 — SBS·JTBC·TV조선·채널A·삼프로TV / Fox Business·Euronews Business는 진행 중 라이브 없어 유지)';
 
 /* 다시 재생되지 않는 예전 소스 ID → 지금 쓰는 소스로 자동 교체
    (브라우저에 저장된 커스텀 소스에 옛 ID가 남아 있어도 되살아나지 않게) */
@@ -513,7 +513,13 @@ const RETIRED_SOURCES = {
   /* 2026-11-30 06시 라이브 점검 — 끝난 고정 영상 → 그 채널의 현 라이브 */
   'wPx85jC3hSE': '9iJxXgKopuY',   // JTBC 뉴스
   'r3Cd6Vy268w': 'BhgENAlaVZU',   // 채널A 뉴스
-  'XKLl70T41Bc': 'NZouUrCcCng'    // 삼프로TV (이전 ID는 11-27 오후 방송 다시보기)
+  'XKLl70T41Bc': 'NZouUrCcCng',   // 삼프로TV (이전 ID는 11-27 오후 방송 다시보기)
+  /* 2026-11-30 15시 라이브 점검 — 끝난 고정 영상 → 그 채널의 현 라이브 */
+  'UDYYiaH3C5Q': 'MKeTxAZkXTg',   // SBS 뉴스
+  '9iJxXgKopuY': 'Kty7aiIUuIE',   // JTBC 뉴스
+  'a6-06IGxYCU': 'tVrxZFJ_n-Q',   // TV조선 뉴스
+  'BhgENAlaVZU': 'bNZEVVLE9xw',   // 채널A 뉴스
+  'NZouUrCcCng': 'GdCI3_l8QpQ'    // 삼프로TV
 };
 /* 유튜브 KBS NEWS 24 라이브 ID(nfnWxzTVJA4)는 2026-11-24 방송 종료로 재생 불가 —
    내장 채널은 공식 온에어(kind:'kbs')로 교체했고, 저장된 커스텀 소스에 남은 ID는
