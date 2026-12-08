@@ -89,9 +89,9 @@ const CHANNELS = [
      고정하고, 채널 ID는 끊겼을 때의 자동 전환용으로 함께 적어 둔다. ID가 오래되면 이 칸은
      OFFLINE이 되므로 주기적으로 갱신해야 한다(하단 ytChannel·web 참고). */
   { id:'nbc', name:'NBC NEWS NOW', short:'NBC', country:'미국', cc:'US', zone:'AMERICAS',
-    kind:'youtube-video', src:'l4YcgWusdwk', ytChannel:'UCeY0bbntWzzVIaj2z3QigXg', status:'live',
+    kind:'youtube-video', src:'eH6alBeXhEc', ytChannel:'UCeY0bbntWzzVIaj2z3QigXg', status:'live',
     web:'https://www.youtube.com/@NBCNews/live',
-    note:'NBC News 공식 유튜브의 24시간 라이브 — NBC News는 하루에 한 번 새 라이브 영상으로 갈아 끼우기 때문에 고정 영상 ID(l4YcgWusdwk = 2026-12-08 15시 교체, “LIVE: NBC News NOW” — 이전 q9h9jrZzu7E “LIVE: NBC News NOW - Dec. 7”는 종료)로 붙여 두었습니다. 방송일이 바뀌면 이 칸이 OFFLINE이 되므로 그때는 소스 변경에서 그날 라이브 ID를 넣거나 @NBCNews/live를 새 창으로 여세요.' },
+    note:'NBC News 공식 유튜브의 24시간 라이브 — NBC News는 하루에 한 번 새 라이브 영상으로 갈아 끼우기 때문에 고정 영상 ID(eH6alBeXhEc = 2026-12-09 06시 교체, “LIVE: NBC News NOW - Dec. 8” — 이전 l4YcgWusdwk는 종료)로 붙여 두었습니다. 방송일이 바뀌면 이 칸이 OFFLINE이 되므로 그때는 소스 변경에서 그날 라이브 ID를 넣거나 @NBCNews/live를 새 창으로 여세요.' },
 
   { id:'ap', name:'AP (ASSOCIATED PRESS)', short:'AP', country:'미국', cc:'US', zone:'AMERICAS',
     kind:'youtube', src:'UC52X5wxOL_s5yw0dQk7NtgA', fallbackVideo:'aR9ZWFNQjCE', status:'live',
@@ -298,9 +298,9 @@ const CHANNELS = [
     note:'MBCNEWS 채널의 그때그때 라이브를 따라갑니다(채널 ID 방식). 고정 스트림이 끊겼을 때 대체 소스로 쓰세요.' },
 
   { id:'sbsnews', name:'SBS 뉴스', short:'SBS', country:'한국', cc:'KR', zone:'KOREA',
-    kind:'youtube-video', src:'fDS2ugdooC8', status:'live', ytChannel:'UCkinYTS9IHqOEwR1Sze2JTw',
+    kind:'youtube-video', src:'nMrAGjT-NEs', status:'live', ytChannel:'UCkinYTS9IHqOEwR1Sze2JTw',
     web:'https://www.sbs.co.kr/live/S01',
-    note:'SBS 뉴스가 내보내는 “SBS 실시간 라이브”를 고정 영상으로 연결합니다(2026-12-08 15시 교체 — 이전 ID hYtLSSMr2AU(“겨울 폭우” SBS 모닝와이드 12/8)는 종료, 현 라이브는 “[🔴LIVE] 신장식 조국혁신당 대표 SBS 뉴스브리핑 출연 / SBS 실시간 라이브” — 채널 /live가 고르는 쪽). SBS는 실시간 라이브를 수시로 새 영상으로 갈아 끼우므로, 끊기면 소스 라이브러리에서 SBS 실시간 라이브의 새 주소로 바꿔 주세요. SBS play 온에어 페이지는 60초 미리보기 뒤 로그인을 요구해 쓸 수 없습니다.' },
+    note:'SBS 뉴스가 내보내는 “SBS 실시간 라이브”를 고정 영상으로 연결합니다(2026-12-09 06시 교체 — 이전 ID fDS2ugdooC8(“신장식 조국혁신당 대표 SBS 뉴스브리핑 출연”)는 종료, 현 라이브는 “[LIVE] ‘조희대 탄핵안 이번 주 신속 처리’..오늘 발의 外 SBS 모닝와이드/ 12/9(수)” — 채널 /live가 고르는 쪽). SBS는 실시간 라이브를 수시로 새 영상으로 갈아 끼우므로, 끊기면 소스 라이브러리에서 SBS 실시간 라이브의 새 주소로 바꿔 주세요. SBS play 온에어 페이지는 60초 미리보기 뒤 로그인을 요구해 쓸 수 없습니다.' },
 
   { id:'sbsnews_auto', name:'SBS 뉴스 · 자동', short:'SBS', country:'한국', cc:'KR', zone:'KOREA',
     kind:'youtube', src:'UCkinYTS9IHqOEwR1Sze2JTw', status:'live', alt:true,
@@ -328,19 +328,19 @@ const CHANNELS = [
     note:'MBN News 공식 유튜브 채널의 그때그때 라이브(채널 ID 방식). 온에어 HLS가 막힐 때 대체 소스로 쓰세요.' },
 
   { id:'jtbcnews', name:'JTBC 뉴스', short:'JTBC', country:'한국', cc:'KR', zone:'KOREA',
-    kind:'youtube-video', src:'pNyMBeL2Wtc', status:'live', ytChannel:'UCsU-I-vHLiaMfV_ceaYz5rQ',
+    kind:'youtube-video', src:'H18yhvAJhlg', status:'live', ytChannel:'UCsU-I-vHLiaMfV_ceaYz5rQ',
     web:'https://onair.jtbc.co.kr/',
-    note:'JTBC 뉴스가 내보내는 실시간 라이브를 고정 영상으로 연결합니다(2026-12-08 15시 교체 — 이전 ID gqFFdD8GfeY(미 국가안보국 AI 암호 해독 연구)는 종료, 현 라이브는 “[LIVE] 한동훈 ‘민주당, 조희대 탄핵안 보고’ 맞불 생중계...의원총회 실시간 반박 / JTBC News” — 채널 /live가 고르는 쪽). JTBC 온에어 API는 외부 출처(CORS)를 거부해 페이지 안 재생이 불가합니다. 방송사가 새 라이브로 갈아 끼우면 소스 라이브러리에서 새 주소로 바꿔 주세요.' },
+    note:'JTBC 뉴스가 내보내는 실시간 라이브를 고정 영상으로 연결합니다(2026-12-09 06시 교체 — 이전 ID pNyMBeL2Wtc(한동훈 의원총회 맞불 생중계)는 종료, 현 라이브는 “[LIVE] 철학이 ‘AI 경쟁력’ 됐다? 수요 늘었다지만…‘하나론 안 돼’ / JTBC News” — 채널 /live가 고르는 쪽). JTBC 온에어 API는 외부 출처(CORS)를 거부해 페이지 안 재생이 불가합니다. 방송사가 새 라이브로 갈아 끼우면 소스 라이브러리에서 새 주소로 바꿔 주세요.' },
 
   { id:'tvchosun_news', name:'TV조선 뉴스', short:'TV조선', country:'한국', cc:'KR', zone:'KOREA',
-    kind:'youtube-video', src:'nI1ad263jCA', status:'live', ytChannel:'UCWlV3Lz_55UaX4JsMj-z__Q',
+    kind:'youtube-video', src:'nIn4YveuMew', status:'live', ytChannel:'UCWlV3Lz_55UaX4JsMj-z__Q',
     web:'https://broadcast.tvchosun.com/onair/on.cstv',
-    note:'뉴스TVCHOSUN이 내보내는 LIVE를 고정 영상으로 연결합니다(2026-12-08 15시 교체 — 이전 ID bgiDHV_WwjE(뉴스트라다무스 Replay)는 종료, 현 라이브는 “[🔴 속보] 한준호, 경선 때 ‘연세대 서울’ 표기도 고발돼···‘학력 누락’은 반부패수사국 배당 [이슈PLAY]” — 채널 /live가 고르는 쪽). TV조선 온에어 스트림은 http 전용·인증서 불일치로 https 화면에서 재생되지 않습니다. 방송사가 새 라이브로 갈아 끼우면 새 주소로 바꿔 주세요.' },
+    note:'뉴스TVCHOSUN이 내보내는 LIVE를 고정 영상으로 연결합니다(2026-12-09 06시 교체 — 이전 ID nI1ad263jCA(한준호 ‘연세대 서울’ 표기 고발 [이슈PLAY])는 종료, 현 라이브는 “한준호 ‘아버지 공무원이라 7번 전학’…父 공무원 아니었다 [✒️뉴스트라다무스 Replay]” — 채널 /live가 고르는 쪽). TV조선 온에어 스트림은 http 전용·인증서 불일치로 https 화면에서 재생되지 않습니다. 방송사가 새 라이브로 갈아 끼우면 새 주소로 바꿔 주세요.' },
 
   { id:'channela_news', name:'채널A 뉴스', short:'채널A', country:'한국', cc:'KR', zone:'KOREA',
-    kind:'youtube-video', src:'CMavMxWuwLQ', status:'live', ytChannel:'UCfq4V1DAuaojnr2ryvWNysw',
+    kind:'youtube-video', src:'9VyIxWn1Iw8', status:'live', ytChannel:'UCfq4V1DAuaojnr2ryvWNysw',
     web:'https://www.ichannela.com/com/cmm/onair.do',
-    note:'채널A 뉴스가 내보내는 라이브를 켜라 실시간 라이브를 고정 영상으로 연결합니다(2026-12-08 15시 교체 — 이전 ID zpzwoyAf_O4(이슈를 켜라 — 한준호 청문회 검증)는 종료, 현 라이브는 “[🔴이슈를 켜라] [LIVE] 건물 통째로 불길에… 하마스 군사조직 수장 사망 / 채널A” — 채널 /live가 고르는 쪽). 채널A는 같은 시각 다른 라이브를 따로 송출하는 경우가 있어 채널 /live가 고르는 쪽을 ID로 잡습니다. 방송사가 새 라이브로 갈아 끼우면 새 주소로 바꿔 주세요.' },
+    note:'채널A 뉴스가 내보내는 라이브를 켜라 실시간 라이브를 고정 영상으로 연결합니다(2026-12-09 06시 교체 — 이전 ID CMavMxWuwLQ(하마스 군사조직 수장 사망)는 종료, 현 라이브는 “[LIVE] [단독]‘동명이인 홍익표’ 선거 벽보 제출 / 채널A” — 채널 /live가 고르는 쪽). 채널A는 같은 시각 다른 라이브를 따로 송출하는 경우가 있어 채널 /live가 고르는 쪽을 ID로 잡습니다. 방송사가 새 라이브로 갈아 끼우면 새 주소로 바꿔 주세요.' },
 
   /* ── 경제뉴스 9분할 전용 — 한국 경제 채널 (2026-11-25 실측)
      사용자 지시(2026-11-25 03:33): "한국은 한국경제 매일경제 삼프로 같은 유튜브 매체부터 라이브하는
@@ -361,9 +361,9 @@ const CHANNELS = [
     note:'매일경제TV 24시간 라이브(공식 유튜브 @mkeconomy_tv)를 고정 영상으로 연결합니다 — 2026-11-25 06:10 교체(이전 ID _as5avhckoM은 다시보기로 끝남).' },
 
   { id:'sampro', name:'삼프로TV', short:'삼프로', country:'한국', cc:'KR', zone:'KOREA',
-    kind:'youtube-video', src:'_FLzqhRJBhU', ytChannel:'UChlv4GSd7OQl3js-jkLOnFA', status:'live',
+    kind:'youtube-video', src:'p2Q1IvYy8JQ', ytChannel:'UChlv4GSd7OQl3js-jkLOnFA', status:'live',
     web:'https://www.youtube.com/@3protv/live',
-    note:'삼프로TV(경제의 신과 함께) 라이브를 고정 영상으로 연결합니다 — 2026-12-08 15시 교체(이전 ID Hm9i8lo28y4(월스트리트 모닝브리핑 26.12.08)는 종료, 현 라이브는 “AI 신용 불안에 메모리 고점론까지…반도체 주춤한 사이 고개 드는 순환매 기대감 [2시 마켓워치]”). 장 마감 뒤에도 편성 라이브가 이어지고, 방송사가 새 라이브로 갈아 끼우면 채널 라이브로 자동 전환됩니다.' },
+    note:'삼프로TV(경제의 신과 함께) 라이브를 고정 영상으로 연결합니다 — 2026-12-09 06시 교체(이전 ID _FLzqhRJBhU(12/8 오후 방송 전체보기)는 종료, 현 라이브는 “FOMC 금리결정 앞두고 뉴욕증시 3대 지수 반등…보안주 재차 동반 ‘급등’_26.12.09 [월스트리트 모닝브리핑]”). 장 마감 뒤에도 편성 라이브가 이어지고, 방송사가 새 라이브로 갈아 끼우면 채널 라이브로 자동 전환됩니다.' },
 
   { id:'osun', name:'오선의 미증시', short:'오선', country:'한국', cc:'KR', zone:'KOREA',
     kind:'youtube', src:'UC_JJ_NhRqPKcIOj5Ko3W_3w', status:'live',
@@ -445,8 +445,8 @@ const CHANNEL_BY_ID = CHANNELS.reduce((m, c) => (m[c.id] = c, m), {});
 /* 이 카탈로그의 빌드 표식 — 화면 하단 신호 스트립에 표시됩니다.
    휴대폰이 옛 파일(브라우저 캐시)을 불러왔는지 이 한 줄로 확인할 수 있고,
    채널·소스를 고칠 때마다 이 값과 index.html의 ?v= 를 함께 올려 주세요. */
-const CHANNELS_BUILD = 'SRC 12-08a';
-const CHANNELS_BUILD_DETAIL = '2026-12-08 06시 라이브 점검(끊긴 고정 영상 6개 교체 — NBC NEWS NOW·SBS·JTBC·TV조선·채널A·삼프로TV / Fox Business·Euronews Business는 진행 중 라이브 없어 유지, 나머지 7개는 정상)';
+const CHANNELS_BUILD = 'SRC 12-09a';
+const CHANNELS_BUILD_DETAIL = '2026-12-09 06시 라이브 점검(끊긴 고정 영상 6개 교체 — NBC NEWS NOW·SBS·JTBC·TV조선·채널A·삼프로TV / Fox Business·Euronews Business는 진행 중 라이브 없어 유지, 나머지 7개는 정상)';
 
 /* 다시 재생되지 않는 예전 소스 ID → 지금 쓰는 소스로 자동 교체
    (브라우저에 저장된 커스텀 소스에 옛 ID가 남아 있어도 되살아나지 않게) */
@@ -613,7 +613,21 @@ const RETIRED_SOURCES = {
   'FB2T_8A0k4g': 'gqFFdD8GfeY',   // JTBC 뉴스 (12-07 15시분)
   'PXNBJz-91H0': 'bgiDHV_WwjE',   // TV조선 뉴스 (12-07 15시분)
   'v0IVqdM6BvQ': 'zpzwoyAf_O4',   // 채널A 뉴스 (12-07 15시분)
-  'O4VBY9kSD6A': 'Hm9i8lo28y4'    // 삼프로TV (12-07 15시분)
+  'O4VBY9kSD6A': 'Hm9i8lo28y4',   // 삼프로TV (12-07 15시분)
+  /* 2026-12-08 15시 라이브 점검 — 끝난 고정 영상 → 그 채널의 현 라이브(12-09 06시 확인분까지 반영) */
+  'q9h9jrZzu7E': 'eH6alBeXhEc',   // NBC NEWS NOW (12-08 06시분 → 12-09 06시 현 라이브)
+  'hYtLSSMr2AU': 'nMrAGjT-NEs',   // SBS 뉴스 (12-08 06시분)
+  'gqFFdD8GfeY': 'H18yhvAJhlg',   // JTBC 뉴스 (12-08 06시분)
+  'bgiDHV_WwjE': 'nIn4YveuMew',   // TV조선 뉴스 (12-08 06시분)
+  'zpzwoyAf_O4': '9VyIxWn1Iw8',   // 채널A 뉴스 (12-08 06시분)
+  'Hm9i8lo28y4': 'p2Q1IvYy8JQ',   // 삼프로TV (12-08 06시분)
+  /* 2026-12-09 06시 라이브 점검 — 끝난 고정 영상 → 그 채널의 현 라이브 */
+  'l4YcgWusdwk': 'eH6alBeXhEc',   // NBC NEWS NOW (12-08 15시분)
+  'fDS2ugdooC8': 'nMrAGjT-NEs',   // SBS 뉴스 (12-08 15시분)
+  'pNyMBeL2Wtc': 'H18yhvAJhlg',   // JTBC 뉴스 (12-08 15시분)
+  'nI1ad263jCA': 'nIn4YveuMew',   // TV조선 뉴스 (12-08 15시분)
+  'CMavMxWuwLQ': '9VyIxWn1Iw8',   // 채널A 뉴스 (12-08 15시분)
+  '_FLzqhRJBhU': 'p2Q1IvYy8JQ'    // 삼프로TV (12-08 15시분)
 };
 /* 유튜브 KBS NEWS 24 라이브 ID(nfnWxzTVJA4)는 2026-11-24 방송 종료로 재생 불가 —
    내장 채널은 공식 온에어(kind:'kbs')로 교체했고, 저장된 커스텀 소스에 남은 ID는
