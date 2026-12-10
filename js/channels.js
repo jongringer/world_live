@@ -298,9 +298,9 @@ const CHANNELS = [
     note:'MBCNEWS 채널의 그때그때 라이브를 따라갑니다(채널 ID 방식). 고정 스트림이 끊겼을 때 대체 소스로 쓰세요.' },
 
   { id:'sbsnews', name:'SBS 뉴스', short:'SBS', country:'한국', cc:'KR', zone:'KOREA',
-    kind:'youtube-video', src:'6if4gh6t8aA', status:'live', ytChannel:'UCkinYTS9IHqOEwR1Sze2JTw',
+    kind:'youtube-video', src:'5rjrgh1ulWA', status:'live', ytChannel:'UCkinYTS9IHqOEwR1Sze2JTw',
     web:'https://www.sbs.co.kr/live/S01',
-    note:'SBS 뉴스가 내보내는 “SBS 실시간 라이브”를 고정 영상으로 연결합니다(2026-12-10 15시 교체 — 이전 ID _j1R_JJMtI0(“‘허위 이력·거짓말·후원자 채용 논란’ 한준호 오늘 인사청문회 / SBS 실시간 라이브”)는 종료, 현 라이브는 “[🔴LIVE] “조희대 대법원장 탄핵 저지” 국민의힘 규탄대회 / SBS 실시간 라이브” — 채널 /live가 고르는 쪽). SBS는 실시간 라이브를 수시로 새 영상으로 갈아 끼우므로, 끊기면 소스 라이브러리에서 SBS 실시간 라이브의 새 주소로 바꿔 주세요. SBS play 온에어 페이지는 60초 미리보기 뒤 로그인을 요구해 쓸 수 없습니다.' },
+    note:'SBS 뉴스가 내보내는 “SBS 실시간 라이브”를 고정 영상으로 연결합니다(2026-12-10 15시 교체 — 이전 ID _j1R_JJMtI0(‘허위 이력·거짓말·후원자 채용 논란’ 한준호 오늘 인사청문회 / SBS 실시간 라이브)는 종료, 현 라이브는 ‘[🔴LIVE] “조희대 대법원장 탄핵안 처리”.. 더불어민주당 의원총회 생중계 / SBS 실시간 라이브’ — 15시 확인 때의 규탄대회 라이브(6if4gh6t8aA)에서 채널 /live가 새 라이브로 넘어가, 배포 직전 재확인분으로 확정). SBS는 실시간 라이브를 수시로 새 영상으로 갈아 끼우므로, 끊기면 소스 라이브러리에서 SBS 실시간 라이브의 새 주소로 바꿔 주세요. SBS play 온에어 페이지는 60초 미리보기 뒤 로그인을 요구해 쓸 수 없습니다.' },
 
   { id:'sbsnews_auto', name:'SBS 뉴스 · 자동', short:'SBS', country:'한국', cc:'KR', zone:'KOREA',
     kind:'youtube', src:'UCkinYTS9IHqOEwR1Sze2JTw', status:'live', alt:true,
@@ -445,7 +445,7 @@ const CHANNEL_BY_ID = CHANNELS.reduce((m, c) => (m[c.id] = c, m), {});
 /* 이 카탈로그의 빌드 표식 — 화면 하단 신호 스트립에 표시됩니다.
    휴대폰이 옛 파일(브라우저 캐시)을 불러왔는지 이 한 줄로 확인할 수 있고,
    채널·소스를 고칠 때마다 이 값과 index.html의 ?v= 를 함께 올려 주세요. */
-const CHANNELS_BUILD = 'SRC 12-10b';
+const CHANNELS_BUILD = 'SRC 12-10c';
 const CHANNELS_BUILD_DETAIL = '2026-12-10 15시 라이브 점검(끊긴 고정 영상 6개 교체 — NBC NEWS NOW·SBS·JTBC·TV조선·채널A·삼프로TV / Fox Business·Euronews Business는 진행 중 라이브 없어 유지, 나머지 7개는 정상)';
 
 /* 다시 재생되지 않는 예전 소스 ID → 지금 쓰는 소스로 자동 교체
@@ -644,7 +644,8 @@ const RETIRED_SOURCES = {
   'mvfWdZ4E-xE': 'OvUe9bgAU0g',    // 삼프로TV (12-09 15시분)
   /* 2026-12-10 15시 라이브 점검 — 끝난 고정 영상 → 그 채널의 현 라이브 */
   'RP4vFAkGZTU': 'EKjfBysIgXk',   // NBC NEWS NOW (12-10 06시분 → 12-10 15시 현 라이브)
-  '_j1R_JJMtI0': '6if4gh6t8aA',   // SBS 뉴스 (12-10 06시분)
+  '_j1R_JJMtI0': '5rjrgh1ulWA',   // SBS 뉴스 (12-10 06시분)
+  '6if4gh6t8aA': '5rjrgh1ulWA',   // SBS 뉴스 (12-10 15시 중간 확인분 → 배포 직전 새 라이브)
   'n85I3oQEx_s': '9ZnUlvuFlgU',   // JTBC 뉴스 (12-10 06시분)
   'fO5GI3C2320': 'ryLLFJ1Sklw',   // TV조선 뉴스 (12-10 06시분)
   '_werZf5WViY': 'uUuMHjGOhGs',   // 채널A 뉴스 (12-10 06시분)
