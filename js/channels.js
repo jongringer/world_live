@@ -328,9 +328,9 @@ const CHANNELS = [
     note:'MBN News 공식 유튜브 채널의 그때그때 라이브(채널 ID 방식). 온에어 HLS가 막힐 때 대체 소스로 쓰세요.' },
 
   { id:'jtbcnews', name:'JTBC 뉴스', short:'JTBC', country:'한국', cc:'KR', zone:'KOREA',
-    kind:'youtube-video', src:'yJ89Mf0_uaY', status:'live', ytChannel:'UCsU-I-vHLiaMfV_ceaYz5rQ',
+    kind:'youtube-video', src:'8Zl3bc20S2A', status:'live', ytChannel:'UCsU-I-vHLiaMfV_ceaYz5rQ',
     web:'https://onair.jtbc.co.kr/',
-    note:'JTBC 뉴스가 내보내는 실시간 라이브를 고정 영상으로 연결합니다(2026-12-11 15시 교체 — 이전 ID 9ZnUlvuFlgU는 종료, 현 라이브는 “[LIVE] 국민의힘 범국민대회…“조희대 대법원장 탄핵 즉각 기각하라” / JTBC News” — 채널 /live가 고르는 쪽). JTBC 온에어 API는 외부 출처(CORS)를 거부해 페이지 안 재생이 불가합니다. 방송사가 새 라이브로 갈아 끼우면 소스 라이브러리에서 새 주소로 바꿔 주세요.' },
+    note:'JTBC 뉴스가 내보내는 실시간 라이브를 고정 영상으로 연결합니다(2026-12-11 15시 교체 — 이전 ID 9ZnUlvuFlgU는 종료, 현 라이브는 “[LIVE] [속보] 헌재 “조희대 탄핵심판 14일 재판관회의…신속·공정하게 심리” / JTBC News” — 채널 /live가 고르는 쪽, 배포 직전 재확인분). JTBC 온에어 API는 외부 출처(CORS)를 거부해 페이지 안 재생이 불가합니다. 방송사가 새 라이브로 갈아 끼우면 소스 라이브러리에서 새 주소로 바꿔 주세요.' },
 
   { id:'tvchosun_news', name:'TV조선 뉴스', short:'TV조선', country:'한국', cc:'KR', zone:'KOREA',
     kind:'youtube-video', src:'so2PltTqQ4qE', status:'live', ytChannel:'UCWlV3Lz_55UaX4JsMj-z__Q',
@@ -445,7 +445,7 @@ const CHANNEL_BY_ID = CHANNELS.reduce((m, c) => (m[c.id] = c, m), {});
 /* 이 카탈로그의 빌드 표식 — 화면 하단 신호 스트립에 표시됩니다.
    휴대폰이 옛 파일(브라우저 캐시)을 불러왔는지 이 한 줄로 확인할 수 있고,
    채널·소스를 고칠 때마다 이 값과 index.html의 ?v= 를 함께 올려 주세요. */
-const CHANNELS_BUILD = 'SRC 12-11a';
+const CHANNELS_BUILD = 'SRC 12-11b';
 const CHANNELS_BUILD_DETAIL = '2026-12-11 15시 라이브 점검(끊긴 고정 영상 6개 교체 — NBC NEWS NOW·SBS·JTBC·TV조선·채널A·삼프로TV / Fox Business·Euronews Business는 진행 중 라이브 없어 유지, 나머지 정상)';
 
 /* 다시 재생되지 않는 예전 소스 ID → 지금 쓰는 소스로 자동 교체
@@ -653,7 +653,8 @@ const RETIRED_SOURCES = {
   /* 2026-12-11 15시 라이브 점검 — 끝난 고정 영상 → 그 채널의 현 라이브 */
   'EKjfBysIgXk': 'unq2Ru7QiPw',   // NBC NEWS NOW (12-11 15시분)
   '5rjrgh1ulWA': '4R-reb3Z1Kc',   // SBS 뉴스 (12-11 15시분)
-  '9ZnUlvuFlgU': 'yJ89Mf0_uaY',   // JTBC 뉴스 (12-11 15시분)
+  '9ZnUlvuFlgU': '8Zl3bc20S2A',   // JTBC 뉴스 (12-11 15시분)
+  'yJ89Mf0_uaY': '8Zl3bc20S2A',   // JTBC 뉴스 (12-11 15시 중간 확인분 → 배포 직전 새 라이브)
   'ryLLFJ1Sklw': 'so2PltTqQ4qE',  // TV조선 뉴스 (12-11 15시분)
   'uUuMHjGOhGs': 'MzGF0aRGO_s',   // 채널A 뉴스 (12-11 15시분)
   'pru_-0FW1T4': '1m0oC7Qaf0Y'    // 삼프로TV (12-11 15시분)
